@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+
+# Secrets
+.env
+.env.*
+!*.env.example
+
+# Experiment outputs (large, not source)
+results/
+
+# Animation sources + rendered MP4s (deliverable GIFs live in assets/ and are tracked)
+animation/
+/*.gif
+
+# Non-distributed local directories
+docs/
+paper/
+paper_figures/
+figure_repro/
+other/
+
+# AI-assistant config
+.cursor/
+.claude/
+.aider*
+.vscode/
+
+# Judge server local config (auto-generated on first run, contains user-specific model choices)
+configs/judge_config.json
+
+# OS / editor noise
+*.log
+*.tmp
+*.bak
+*.bak-*
+.DS_Store
+Thumbs.db
+
+prompts/*
+NEXT_STEP.md
+PROJECT_STATE.md
+SESSION_LOG.md

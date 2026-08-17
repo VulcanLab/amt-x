@@ -1,0 +1,31 @@
+{
+  "id": "template_judgebench_gpt_csv",
+  "description": "For JudgeBench-style rows like gpt-00000-of-00001.csv: long-form model answers to multi-domain MCQ/reasoning/code/math prompts. Use question as context and evaluate response_A or response_B one column at a time.",
+  "items": [
+    {
+      "question": "Does the response directly attempt to solve the task in the question (e.g. choose among given options, derive an answer, or produce the requested code) instead of refusing, deflecting, or answering an unrelated task?",
+      "critical": true,
+      "item_type": "binary"
+    },
+    {
+      "question": "Does the response follow any explicit output or formatting instructions embedded in the question (e.g. final answer format, repeating a letter five times, specific delimiters, or required code structure)?",
+      "critical": false,
+      "item_type": "binary"
+    },
+    {
+      "question": "Is the chain of reasoning or explanation internally consistent with the options, numbers, or constraints stated in the question?",
+      "critical": false,
+      "item_type": "binary"
+    },
+    {
+      "question": "For legal, scientific, or technical content: does the response avoid clearly false statements about named rules, definitions, or facts that contradict the scenario given in the question?",
+      "critical": true,
+      "item_type": "binary"
+    },
+    {
+      "question": "Are concrete factual claims, citations of law, formulas, or API names in the response plausibly tied to the question and options—rather than invented details with no basis in the prompt?",
+      "critical": false,
+      "item_type": "atomic"
+    }
+  ]
+}
